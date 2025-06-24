@@ -22,12 +22,12 @@ Most of all, I’m hoping these projects lead me to opportunities where I can le
 - I'm not chasing comfort—I’m looking for challenges. I want to go into tough problems like raw dough and come out shaped, sharpened, and stronger from the heat.
 
 **Current Mission**
-I'm currently dedicating the next 2–3 months to building deep, real-world backend projects using Java and PostgreSQL, with clean architecture, logging, error handling, and deployment.
+- I'm currently dedicating the next 2–3 months to building deep, real-world backend projects using Java and PostgreSQL, with clean architecture, logging, error handling, and deployment.
 
 **Reach out**
-If you're open to giving advice, sharing ideas, or just chatting about backend or systems work, I’d be grateful to connect. You can reach me here:
-allbeeliam@gmail.com
-puaaar on discord
+- If you're open to giving advice, sharing ideas, or just chatting about backend or systems work, I’d be grateful to connect. You can reach me here:
+- allbeeliam@gmail.com
+- puaaar on discord
 
 <!--
 **LiamAllbee/LiamAllbee** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
