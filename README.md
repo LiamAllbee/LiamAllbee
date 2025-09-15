@@ -1,4 +1,5 @@
 ## 👋 Hi I'm Liam Allbee
+[Currently profile is on break since August as I'm swamped doing school and work at the same time]
 
 I'm software engineering student with a serious drive to tackle complex challenges. My passion lies in backend engineering, where I find deep satisfaction in solving difficult problems, building systems, and constantly learning. 
 
